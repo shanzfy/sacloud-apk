@@ -1,6 +1,6 @@
 # 📱 SA Cloud APK (`sacloud-apk`)
 
-![Version](https://img.shields.io/badge/Version-v1.0.0-blue?style=for-the-badge)
+![Latest Release](https://img.shields.io/github/v/release/shanzfy/sacloud-apk?style=for-the-badge&label=Latest%20Version&color=blue)
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
@@ -11,15 +11,13 @@
 
 ## 📥 Download Latest Release
 
-Click the button below to download the latest official APK directly from the Releases section:
+Click the button below to download the latest official APK directly from the [Releases](https://github.com/shanzfy/sacloud-apk/releases/latest) section:
 
 <p align="left">
   <a href="https://github.com/shanzfy/sacloud-apk/releases/latest">
-    <img src="https://img.shields.io/badge/Download_APK-v1.0.0-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download SA Cloud APK" height="45"/>
+    <img src="https://img.shields.io/github/v/release/shanzfy/sacloud-apk?style=for-the-badge&logo=android&logoColor=white&label=Download%20Latest%20APK&color=2ea44f" alt="Download Latest SA Cloud APK" height="45"/>
   </a>
 </p>
-
-> **Note:** Make sure to replace `v1.0.0` with your actual release version and upload your `.apk` file under the **Releases** tab in this repository.
 
 ---
 
@@ -46,22 +44,18 @@ Click the button below to download the latest official APK directly from the Rel
 
 ## 🚀 How to Install
 
-1. **Download the APK:** Click the **Download APK** button above to get the latest `.apk` file.
+1. **Download the APK:** Click the **Download Latest APK** button above to get the latest `.apk` file.
 2. **Allow Unknown Sources:** 
    - Go to your phone's **Settings** > **Security** (or **Apps & Notifications**).
    - Enable **Install from Unknown Sources** for your browser or file manager.
-3. **Install the App:** Open your **Downloads** folder, tap on `sacloud-v1.0.0.apk`, and select **Install**.
+3. **Install the App:** Open your **Downloads** folder, tap on the downloaded `sacloud-*.apk` file, and select **Install**.
 4. **Launch:** Once installed, open **SA Cloud** from your app drawer and sign in to get started.
 
 ---
 
-## 📝 Changelog
+## 📝 Release History
 
-### **v1.0.0** *(Initial Release)*
-- 🎉 Initial public release of SA Cloud for Android.
-- ✅ Added core file upload, download, and folder management features.
-- ✅ Implemented user authentication and cloud sync.
-- ✅ UI optimizations and bug fixes.
+View all version updates, release notes, and changelogs on the [GitHub Releases](https://github.com/shanzfy/sacloud-apk/releases) page.
 
 ---
 
